@@ -1,0 +1,2 @@
+- Populate `.env`
+- Run `node export-messages.js`
